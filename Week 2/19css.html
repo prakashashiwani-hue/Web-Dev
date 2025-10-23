@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Selectors Demo</title>
+    <style>
+        /* Universal Selector */
+        * {
+            font-family: "Segoe UI", Arial, sans-serif;
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background: #f7f9fc;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            background: #2b7a78;
+            color: white;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+        }
+
+        section {
+            background: white;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            margin: 15px auto;
+            padding: 20px;
+            max-width: 700px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        section h2 {
+            color: #17252a;
+            margin-bottom: 10px;
+            border-bottom: 2px solid #3aafa9;
+            padding-bottom: 5px;
+        }
+
+        /* ID Selector */
+        #special {
+            background: #def7d7;
+            padding: 10px;
+            border-left: 5px solid #379237;
+            font-weight: bold;
+        }
+
+        /* Class Selector */
+        .highlight {
+            background: #fff3b0;
+            padding: 5px;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        /* Group Selector */
+        h3, p {
+            color: #1a535c;
+        }
+    </style>
+</head>
+<body>
+
+    <h1> CSS Selectors Showcase</h1>
+
+    <section>
+        <h2>1. Universal Selector (*)</h2>
+        <p>This text shows font and spacing applied by the universal selector.</p>
+    </section>
+
+    <section>
+        <h2>2. ID Selector (#special)</h2>
+        <p id="special">This paragraph is styled with an ID selector.</p>
+    </section>
+
+    <section>
+        <h2>3. Class Selector (.highlight)</h2>
+        <p class="highlight">This paragraph is styled using a Class selector.</p>
+    </section>
+
+    <section>
+        <h2>4. Group Selector (h3, p)</h2>
+        <h3>This is a heading styled with Group Selector.</h3>
+        <p>This is a paragraph styled with Group Selector.</p>
+    </section>
+
+</body>
+</html>

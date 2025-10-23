@@ -1,0 +1,27 @@
+.card{
+    width: 20vw;
+    height:20vw  ;
+    background-color: rgb(221, 109, 171)  ;
+    border: 5px rgb(20, 21, 18) solid;
+    padding: 10px  ;
+    margin: 20px 20px 20px 40vw ;
+}
+
+h1{
+    color: rgb(10, 155, 204);
+    text-align: center;
+      
+}
+
+h2{
+    text-align: center;
+}
+
+p{
+    text-align: center;
+}
+
+.card:hover  {
+    color: rgb(210, 198, 30);
+    transform: scale(1.2); 
+}

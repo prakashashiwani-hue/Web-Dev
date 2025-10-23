@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Selectors Example</title>
+  <style>
+    /* 1. Universal Selector */
+    * {
+      font-family: Arial, sans-serif;
+      margin: 5px;
+    }
+
+    /* 2. ID Selector */
+    #main-heading {
+      color: darkblue;
+      text-align: center;
+    }
+
+    /* 3. Class Selector */
+    .highlight {
+      background-color: yellow;
+      font-weight: bold;
+    }
+
+    /* 4. Group Selector */
+    h2, p {
+      color: darkred;
+    }
+  </style>
+</head>
+<body>
+  <h1 id="main-heading">CSS Selectors Example</h1>
+
+  <h2>Welcome to CSS</h2>
+  <p>This is a normal paragraph styled with the group selector.</p>
+
+  <p class="highlight">This paragraph uses a class selector for highlighting.</p>
+</body>
+</html>

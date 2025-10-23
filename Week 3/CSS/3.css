@@ -1,0 +1,26 @@
+/* h1{
+    background-color: aqua;
+}
+
+h2{
+    background-color: brown;
+}
+ul{
+    background-color: azure;
+}
+#first{
+    background-color: rgb(255, 0, 162);
+}
+
+.third{
+    background-color: cornflowerblue;
+} */
+
+/* font */
+h1{
+    font-size: 80px;
+}
+
+ul{
+    font-size: 60px;
+}

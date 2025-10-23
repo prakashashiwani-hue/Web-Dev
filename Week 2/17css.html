@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Selectors Example</title>
+  <style>
+    /* 1. Universal Selector */
+    * {
+      font-family: Arial, sans-serif;
+    }
+
+    /* 2. Element Selector */
+    h1 {
+      color: darkblue;
+      text-align: center;
+    }
+
+    /* 3. Class Selector */
+    .highlight {
+      background-color: yellow;
+      font-weight: bold;
+    }
+
+    /* 4. ID Selector */
+    #unique {
+      color: white;
+      background: green;
+      padding: 5px;
+    }
+
+    /* 5. Grouping Selector */
+    h2, p {
+      color: darkred;
+    }
+
+    /* 6. Descendant Selector */
+    div p {
+      font-style: italic;
+    }
+
+    /* 7. Child Selector */
+    div > span {
+      color: purple;
+    }
+
+    /* 8. Adjacent Sibling Selector */
+    h2 + p {
+      border: 1px solid black;
+      padding: 4px;
+    }
+
+    /* 9. Attribute Selector */
+    input[type="text"] {
+      border: 2px solid blue;
+      padding: 5px;
+    }
+
+    /* 10. Pseudo-class Selector */
+    a:hover {
+      color: red;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <h1>CSS Selector Example</h1>
+
+  <h2>Welcome!</h2>
+  <p>This is a simple paragraph after H2 (check adjacent sibling selector).</p>
+
+  <p class="highlight">This paragraph uses a class selector.</p>
+  <p id="unique">This one uses an ID selector.</p>
+
+  <div>
+    <p>Paragraph inside a div (descendant selector).</p>
+    <span>Span inside div (child selector).</span>
+  </div>
+
+  <form>
+    <input type="text" placeholder="Enter your name">
+    <br><br>
+    <input type="submit" value="Submit">
+  </form>
+
+  <a href="#">Hover over this link</a>
+</body>
+</html>
